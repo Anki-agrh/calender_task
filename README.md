@@ -1,16 +1,36 @@
-# React + Vite
+A high-fidelity, interactive React + Vite application designed to mimic the tactile, physical experience of a premium spiral-bound wall calendar. This project moves away from generic digital UI, focusing on Material Design, Physicality, and Accessibility (WCAG).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Key Features**
+- Physical "Wall" Aesthetic
+Spiral Coil Bound: Custom-designed absolute elements that mimic a real-world binder.
+Spine Depth: Subtle CSS gradients create a "spine shadow," giving the paper a realistic 3D curve.
+Editorial Layout: A balanced 50/50 split between artistic hero images and functional interactive areas.
 
-Currently, two official plugins are available:
+- Dynamic Theme Engine
+One-Click Palette Sync: Choose from Blue, Green, Purple, Rose, and Slate.
+Global Reactivity: The entire UI—including headers, date range pills, selection circles, and legends—synchronizes instantly with the chosen theme.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Pro Photo Wall
+Smart Overlays: Features a "Wall Style" branding overlay that automatically hides when a custom photo is uploaded to keep your images clean.
+Permanent Hero: Set high-resolution images (like the Slate-Mercedes combo) as stable defaults for a premium look.
 
-## React Compiler
+- Interactive Range Logging
+Drag-to-Select Logic: A custom-engineered grid that allows users to drag across dates to log specific periods.
+Themed Notes Panel: An integrated memo area with a "Lined Paper" feel, specifically designed for range-based planning.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Installation & Setup**
+- Clone the Project
 
-## Expanding the ESLint configuration
+Bash
+git clone https://github.com/ANKITA-AGRAHARI/calender_task.git
+cd calendertask
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Install Dependencies
+
+Bash
+npm install
+
+- Launch Development Server
+
+Bash
+npm run dev
