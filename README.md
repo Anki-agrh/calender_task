@@ -19,18 +19,13 @@ Drag-to-Select Logic: A custom-engineered grid that allows users to drag across 
 Themed Notes Panel: An integrated memo area with a "Lined Paper" feel, specifically designed for range-based planning.
 
 **Installation & Setup**
-- Clone the Project
 
-Bash
+- Clone the Project
 git clone https://github.com/ANKITA-AGRAHARI/calender_task.git
 cd calendertask
 
 - Install Dependencies
-
-Bash
 npm install
 
 - Launch Development Server
-
-Bash
 npm run dev
