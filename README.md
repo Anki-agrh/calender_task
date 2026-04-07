@@ -21,11 +21,17 @@ Themed Notes Panel: An integrated memo area with a "Lined Paper" feel, specifica
 **Installation & Setup**
 
 - Clone the Project
+```
 git clone https://github.com/ANKITA-AGRAHARI/calender_task.git
 cd calendertask
+```
 
 - Install Dependencies
+```
 npm install
+```
 
 - Launch Development Server
+```
 npm run dev
+```
